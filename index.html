@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriWeather - Farming & Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>🌱 AgriWeather</h2>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#weather">Weather</a>
+            <a href="#forecast">Forecast</a>
+            <a href="#crops">Crop Management</a>
+            <a href="#tips">Farming Tips</a>
+        </nav>
+
+        <p class="side-footer">Smart Farming System</p>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Farming & Weather Dashboard</h1>
+                <p>Monitor the weather and manage your farm.</p>
+            </div>
+            <span id="today"></span>
+        </header>
+
+        <section id="dashboard">
+            <h2>Dashboard Overview</h2>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>🌡️ Temperature</h3>
+                    <p id="temperature">-- °C</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>💧 Humidity</h3>
+                    <p id="humidity">-- %</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>🌬️ Wind Speed</h3>
+                    <p id="wind">-- km/h</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>🌤️ Condition</h3>
+                    <p id="condition">Loading...</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="weather">
+            <h2>Weather Monitoring</h2>
+
+            <div class="weather-box">
+                <h3>Current Weather</h3>
+                <p id="weather-description">
+                    Weather information will appear here.
+                </p>
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Enter city or municipality"
+                    value="General Santos"
+                >
+
+                <button onclick="getWeather()">Check Weather</button>
+                <p id="weather-message"></p>
+            </div>
+        </section>
+
+        <section id="forecast">
+            <h2>7-Day Weather Forecast</h2>
+            <div class="forecast-container" id="forecast-container">
+                <p>Check the weather to see the forecast.</p>
+            </div>
+        </section>
+
+        <section id="crops">
+            <h2>Crop Management</h2>
+
+            <div class="crop-box">
+                <h3>Add New Crop</h3>
+
+                <input type="text" id="cropName"
+                    placeholder="Crop name">
+
+                <input type="date" id="plantDate">
+
+                <button onclick="addCrop()">Add Crop</button>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Crop Name</th>
+                                <th>Planting Date</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="cropList"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="tips">
+            <h2>Farming Tips</h2>
+
+            <div class="tips-container">
+                <div class="tip-card">
+                    <h3>🌾 Rice Farming</h3>
+                    <p>Monitor water levels and keep your rice field clean.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h3>🌽 Corn Farming</h3>
+                    <p>Plant corn in suitable soil and monitor rainfall.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h3>🥬 Vegetable Farming</h3>
+                    <p>Water vegetables properly and protect them from pests.</p>
+                </div>
+
+                <div class="tip-card">
+                    <h3>🌧️ Rainy Season</h3>
+                    <p>Check drainage systems and prepare for heavy rainfall.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 AgriWeather | Farming & Weather Monitoring System</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
